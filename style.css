@@ -1,0 +1,118 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f8f9fa;
+  color: #333;
+}
+
+header {
+  background: linear-gradient(to right, #ff0000, #ff7300);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+header .user {
+  font-weight: bold;
+}
+
+.container {
+  max-width: 800px;
+  background: white;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.banner {
+  background: linear-gradient(to right, #31c36b, #36c4aa);
+  color: white;
+  padding: 10px 15px;
+  border-radius: 5px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.overall {
+  text-align: center;
+  margin: 30px 0;
+}
+
+.overall-score {
+  font-size: 80px;
+  font-weight: bold;
+  color: #d00;
+  margin: 0;
+}
+
+.score-boxes {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.box {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+  padding: 15px 25px;
+  text-align: center;
+  flex: 1;
+  min-width: 120px;
+}
+
+.box h3 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.box p {
+  margin: 10px 0 0;
+  font-size: 28px;
+  font-weight: bold;
+  color: #c00;
+}
+
+.buttons {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.btn {
+  border: none;
+  border-radius: 5px;
+  padding: 10px 20px;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 0 10px;
+  color: white;
+}
+
+.rebook {
+  background-color: #e21837;
+}
+
+.download {
+  background-color: #d00;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+footer {
+  text-align: center;
+  color: #777;
+  padding: 20px;
+  font-size: 14px;
+}
